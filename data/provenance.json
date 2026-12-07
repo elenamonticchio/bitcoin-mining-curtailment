@@ -1,0 +1,26 @@
+{
+  "prepared_at_utc": "2026-11-19T13:18:48.046490+00:00",
+  "days": 365,
+  "intervals_observed": 32431,
+  "curtailment_MWh": 461042.688494371,
+  "zero_days": 6,
+  "missing_data_policy": "CAISO: zero per intervalli non elencati secondo Read_me; Bitcoin: errore, nessuna interpolazione.",
+  "date_alignment": "Data CAISO locale con data giornaliera UTC Blockchain.com; convenzione del modello giornaliero, non sincronizzazione intraday del mercato.",
+  "sources": [
+    {
+      "file": "caiso_2018.xlsx",
+      "url": "https://www.caiso.com/documents/productionandcurtailmentsdata_2018.xlsx",
+      "sha256": "d944f799a866623b125a4b8b1f544c2289ea4e736c200217a19bbfdb555cf2a3"
+    },
+    {
+      "file": "market-price.json",
+      "url": "https://api.blockchain.info/charts/market-price?timespan=365days&start=2018-01-01&format=json&sampled=false",
+      "sha256": "bd06a088815aa8f28994e84898d463f4356614c7c44b59bd42db66cd1b8a1421"
+    },
+    {
+      "file": "hash-rate.json",
+      "url": "https://api.blockchain.info/charts/hash-rate?timespan=365days&start=2018-01-01&format=json&sampled=false",
+      "sha256": "7d7af71395629309857cd9d9e3c7f42083e27fb3c40e01a86e10b70f360cee13"
+    }
+  ]
+}

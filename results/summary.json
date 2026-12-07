@@ -1,0 +1,17 @@
+{
+  "base_S9": {
+    "machine": "S9",
+    "N": 49484,
+    "BTC_mined": 6036.377601776604,
+    "revenue_usd": 49519776.971240126,
+    "investment_usd": 29690400,
+    "profit_usd": 19829376.971240126,
+    "ROR": 0.6678716679883103,
+    "energy_MWh": 235657.78870078467,
+    "curtailment_usage": 0.5111409302908008,
+    "capacity_factor": 0.42705566779249826,
+    "CO2_counterfactual_t": 55850.89592208596
+  },
+  "total_curtailment_MWh": 461042.688494371,
+  "model": "Ricostruzione indipendente; non replica numerica esatta degli autori"
+}
